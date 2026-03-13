@@ -1,0 +1,11 @@
+pub mod admin_controller;
+pub mod auth_controller;
+pub mod dashboard_controller;
+pub mod forum_controller;
+pub mod group_controller;
+pub mod notification_controller;
+pub mod onboarding_controller;
+pub mod robot_controller;
+pub mod search_controller;
+pub mod wiki_controller;
+pub mod software_controller;

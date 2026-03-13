@@ -1,0 +1,12 @@
+pub mod admin;
+pub mod auth;
+pub mod dashboard;
+pub mod forum;
+pub mod group;
+pub mod notification;
+pub mod onboarding;
+pub mod robot;
+pub mod search;
+pub mod software;
+pub mod user;
+pub mod wiki;
